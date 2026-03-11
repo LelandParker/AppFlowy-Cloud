@@ -84,7 +84,7 @@ lazy_static = "1.4.0"
 itertools = "0.12.0"
 validator.workspace = true
 rayon.workspace = true
-aws-sdk-s3 = { version = "1.36.0", features = [
+aws-sdk-s3 = { version = "1.72.0", features = [
   "behavior-version-latest",
   "rt-tokio",
 ] }
