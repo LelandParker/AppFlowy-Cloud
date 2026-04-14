@@ -84,7 +84,7 @@ lazy_static = "1.4.0"
 itertools = "0.12.0"
 validator.workspace = true
 rayon.workspace = true
-aws-sdk-s3 = { version = "1.36.0", features = [
+aws-sdk-s3 = { version = "1.72.0", features = [
   "behavior-version-latest",
   "rt-tokio",
 ] }
@@ -92,6 +92,6 @@ zstd.workspace = true
 indexer.workspace = true
 
 [dev-dependencies]
-rand = "0.8.5"
+rand = "0.9.3"
 workspace-template.workspace = true
 unicode-normalization = "0.1.24"
